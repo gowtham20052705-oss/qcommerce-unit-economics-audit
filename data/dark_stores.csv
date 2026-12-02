@@ -1,0 +1,7 @@
+store_id,zone,monthly_fixed_cost,rider_cost_per_order,target_sla_mins
+101,Koramangala,28000,35,12
+102,HSR Layout,24000,35,12
+103,Indiranagar,28000,35,12
+104,Whitefield,19000,40,12
+105,RR Nagar,17000,34,12
+106,Jayanagar,15000,34,12

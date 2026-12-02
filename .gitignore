@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+outputs/
+web_dashboard/node_modules/
+web_dashboard/dist/
