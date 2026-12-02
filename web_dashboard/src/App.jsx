@@ -14,7 +14,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('command');
   const [selectedZone, setSelectedZone] = useState('ALL');
 
-  const { stores, mom, sla, promo, cohorts, heatmap, pareto, sampleOrders } = auditData;
+  const { stores = [], mom = [], sla = [], promo = [], cohorts = [], heatmap = [], pareto = [], sampleOrders = [] } = auditData || {};
   const activeStore = selectedZone === 'ALL' ? null : stores.find((s) => s.zone === selectedZone);
 
   const wfSource = activeStore || {
