@@ -133,7 +133,7 @@ export default function App() {
               >
                 <option value="ALL">All 6 Stores (Network View)</option>
                 {stores.map((s) => (
-                  <option key={s.store_id} value={s.zone}>{s.zone} ({s.orders.toLocaleString('en-IN')} orders)</option>
+                  <option key={s.store_id} value={s.zone}>{s.zone} ({(s.total_orders || 0).toLocaleString('en-IN')} orders)</option>
                 ))}
               </select>
             </div>
@@ -146,10 +146,10 @@ export default function App() {
               <div style={{ background: '#111827', padding: '18px', borderRadius: '12px', border: '1px solid #1f2937' }}>
                 <div style={{ fontSize: '12px', color: '#94a3b8', fontWeight: 600 }}>{activeStore ? `${activeStore.zone} GMV` : 'Network Gross GMV'}</div>
                 <div style={{ fontSize: '24px', fontWeight: 800, color: '#38bdf8', marginTop: '6px' }}>
-                  {activeStore ? `Rs ${activeStore.gmv.toLocaleString('en-IN')}` : 'Rs 1.63 Cr'}
+                  {activeStore ? `Rs ${(activeStore.gmv || 0).toLocaleString('en-IN')}` : 'Rs 1.63 Cr'}
                 </div>
                 <div style={{ fontSize: '12px', color: '#9ca3af', marginTop: '4px' }}>
-                  {activeStore ? `${activeStore.delivered_orders.toLocaleString('en-IN')} delivered orders` : '7.8x Jan–Oct volume growth'}
+                  {activeStore ? `${(activeStore.delivered_orders || 0).toLocaleString('en-IN')} delivered orders` : '7.8x Jan–Oct volume growth'}
                 </div>
               </div>
 
@@ -171,7 +171,7 @@ export default function App() {
                   {activeStore ? `${activeStore.stockout_pct}%` : '15.7% (HSR)'}
                 </div>
                 <div style={{ fontSize: '12px', color: '#9ca3af', marginTop: '4px' }}>
-                  {activeStore ? `Lost GMV: Rs ${activeStore.lost_gmv.toLocaleString('en-IN')}` : 'Rs 5,66,774 lost GMV vs 3.0% peers'}
+                  {activeStore ? `Lost GMV: Rs ${(activeStore.lost_gmv || 0).toLocaleString('en-IN')}` : 'Rs 5,66,774 lost GMV vs 3.0% peers'}
                 </div>
               </div>
 
@@ -321,7 +321,7 @@ export default function App() {
                     {cohorts.map((c, idx) => (
                       <tr key={idx} style={{ borderBottom: '1px solid #1f2937' }}>
                         <td style={{ textAlign: 'left', padding: '12px 8px', fontWeight: 600 }}>{c.first_order_sla}</td>
-                        <td style={{ padding: '12px 8px' }}>{c.m0_users.toLocaleString('en-IN')}</td>
+                        <td style={{ padding: '12px 8px' }}>{(c.m0_users || 0).toLocaleString('en-IN')}</td>
                         {[c.m1_retention_pct, c.m2_retention_pct, c.m3_retention_pct].map((v, i) => (
                           <td key={i} style={{ padding: '6px' }}>
                             <div style={{ background: v >= 45 ? '#065f46' : v >= 38 ? '#0f766e' : '#7f1d1d', padding: '8px 4px', borderRadius: '6px', fontWeight: 700 }}>
