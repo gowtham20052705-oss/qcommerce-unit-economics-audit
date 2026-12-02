@@ -1,0 +1,2662 @@
+{
+  "stores": [
+    {
+      "store_id": 102,
+      "zone": "HSR Layout",
+      "total_orders": 12257,
+      "delivered_orders": 10087,
+      "stockout_pct": 15.7,
+      "gmv": 2928085.0,
+      "product_margin": 614904.0,
+      "delivery_fees": 65750.0,
+      "discounts": 243540.0,
+      "rider_costs": 353045,
+      "fixed_costs": 240000,
+      "cm1_per_order": 8.33,
+      "net_profit": -155931.0,
+      "lost_gmv": 566774.0
+    },
+    {
+      "store_id": 106,
+      "zone": "Jayanagar",
+      "total_orders": 5062,
+      "delivered_orders": 4827,
+      "stockout_pct": 2.9,
+      "gmv": 1792823.0,
+      "product_margin": 378048.0,
+      "delivery_fees": 51275.0,
+      "discounts": 49291.0,
+      "rider_costs": 164118,
+      "fixed_costs": 150000,
+      "cm1_per_order": 44.73,
+      "net_profit": 65914.0,
+      "lost_gmv": 48730.0
+    },
+    {
+      "store_id": 104,
+      "zone": "Whitefield",
+      "total_orders": 6965,
+      "delivered_orders": 6549,
+      "stockout_pct": 4.0,
+      "gmv": 2466931.0,
+      "product_margin": 518335.0,
+      "delivery_fees": 67975.0,
+      "discounts": 68419.0,
+      "rider_costs": 261960,
+      "fixed_costs": 190000,
+      "cm1_per_order": 39.08,
+      "net_profit": 65931.0,
+      "lost_gmv": 107079.0
+    },
+    {
+      "store_id": 105,
+      "zone": "RR Nagar",
+      "total_orders": 6200,
+      "delivered_orders": 5913,
+      "stockout_pct": 2.7,
+      "gmv": 2192736.0,
+      "product_margin": 461791.0,
+      "delivery_fees": 63350.0,
+      "discounts": 61223.0,
+      "rider_costs": 201042,
+      "fixed_costs": 170000,
+      "cm1_per_order": 44.46,
+      "net_profit": 92876.0,
+      "lost_gmv": 68646.0
+    },
+    {
+      "store_id": 101,
+      "zone": "Koramangala",
+      "total_orders": 9749,
+      "delivered_orders": 9276,
+      "stockout_pct": 3.0,
+      "gmv": 3445148.0,
+      "product_margin": 723182.0,
+      "delivery_fees": 99025.0,
+      "discounts": 96223.0,
+      "rider_costs": 324660,
+      "fixed_costs": 280000,
+      "cm1_per_order": 43.26,
+      "net_profit": 121324.0,
+      "lost_gmv": 105934.0
+    },
+    {
+      "store_id": 103,
+      "zone": "Indiranagar",
+      "total_orders": 9767,
+      "delivered_orders": 9315,
+      "stockout_pct": 2.9,
+      "gmv": 3474075.0,
+      "product_margin": 730751.0,
+      "delivery_fees": 97175.0,
+      "discounts": 98106.0,
+      "rider_costs": 326025,
+      "fixed_costs": 280000,
+      "cm1_per_order": 43.35,
+      "net_profit": 123795.0,
+      "lost_gmv": 104325.0
+    }
+  ],
+  "mom": [
+    {
+      "m_num": 1,
+      "month": "Jan",
+      "gmv_lakhs": 3.62,
+      "cm1_per_order": 40.87
+    },
+    {
+      "m_num": 2,
+      "month": "Feb",
+      "gmv_lakhs": 5.94,
+      "cm1_per_order": 39.66
+    },
+    {
+      "m_num": 3,
+      "month": "Mar",
+      "gmv_lakhs": 8.71,
+      "cm1_per_order": 37.78
+    },
+    {
+      "m_num": 4,
+      "month": "Apr",
+      "gmv_lakhs": 11.99,
+      "cm1_per_order": 36.97
+    },
+    {
+      "m_num": 5,
+      "month": "May",
+      "gmv_lakhs": 14.49,
+      "cm1_per_order": 36.82
+    },
+    {
+      "m_num": 6,
+      "month": "Jun",
+      "gmv_lakhs": 17.38,
+      "cm1_per_order": 36.78
+    },
+    {
+      "m_num": 7,
+      "month": "Jul",
+      "gmv_lakhs": 21.64,
+      "cm1_per_order": 35.59
+    },
+    {
+      "m_num": 8,
+      "month": "Aug",
+      "gmv_lakhs": 24.16,
+      "cm1_per_order": 34.07
+    },
+    {
+      "m_num": 9,
+      "month": "Sep",
+      "gmv_lakhs": 26.65,
+      "cm1_per_order": 33.49
+    },
+    {
+      "m_num": 10,
+      "month": "Oct",
+      "gmv_lakhs": 28.41,
+      "cm1_per_order": 33.23
+    }
+  ],
+  "sla": [
+    {
+      "bucket": "<=10m (Fast)",
+      "share": 35.5,
+      "avg_rating": 4.63,
+      "bad_review_pct": 3.0
+    },
+    {
+      "bucket": "10-15m (On-Time)",
+      "share": 49.8,
+      "avg_rating": 4.3,
+      "bad_review_pct": 6.0
+    },
+    {
+      "bucket": "15-20m (Late)",
+      "share": 11.8,
+      "avg_rating": 3.35,
+      "bad_review_pct": 25.6
+    },
+    {
+      "bucket": ">20m (Severe)",
+      "share": 2.9,
+      "avg_rating": 2.48,
+      "bad_review_pct": 55.5
+    }
+  ],
+  "promo": [
+    {
+      "tier": "< Rs 199",
+      "hsr_avg_disc": 38.7,
+      "hsr_cm1": -16.05,
+      "peer_cm1": 17.36,
+      "hsr_loss_pct": 75.5
+    },
+    {
+      "tier": "Rs 199-299",
+      "hsr_avg_disc": 25.5,
+      "hsr_cm1": -8.73,
+      "peer_cm1": 33.43,
+      "hsr_loss_pct": 56.5
+    },
+    {
+      "tier": "Rs 300-499",
+      "hsr_avg_disc": 12.5,
+      "hsr_cm1": 31.35,
+      "peer_cm1": 32.66,
+      "hsr_loss_pct": 11.0
+    },
+    {
+      "tier": "Rs 500+",
+      "hsr_avg_disc": 15.3,
+      "hsr_cm1": 78.36,
+      "peer_cm1": 93.97,
+      "hsr_loss_pct": 0.0
+    }
+  ],
+  "cohorts": [
+    {
+      "first_order_sla": "On-Time (<=12m)",
+      "m0_users": 4358,
+      "m1_retention_pct": 48.0,
+      "m2_retention_pct": 45.4,
+      "m3_retention_pct": 39.0
+    },
+    {
+      "first_order_sla": "Breached (>12m)",
+      "m0_users": 2930,
+      "m1_retention_pct": 39.0,
+      "m2_retention_pct": 36.4,
+      "m3_retention_pct": 31.7
+    }
+  ],
+  "heatmap": [
+    {
+      "zone": "HSR Layout",
+      "hr": 0,
+      "orders": 104,
+      "breach_pct": 29.8
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 1,
+      "orders": 33,
+      "breach_pct": 27.3
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 2,
+      "orders": 11,
+      "breach_pct": 45.5
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 3,
+      "orders": 5,
+      "breach_pct": 40.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 4,
+      "orders": 6,
+      "breach_pct": 0.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 5,
+      "orders": 25,
+      "breach_pct": 40.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 6,
+      "orders": 115,
+      "breach_pct": 33.9
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 7,
+      "orders": 210,
+      "breach_pct": 29.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 8,
+      "orders": 315,
+      "breach_pct": 27.3
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 9,
+      "orders": 322,
+      "breach_pct": 33.5
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 10,
+      "orders": 277,
+      "breach_pct": 35.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 11,
+      "orders": 419,
+      "breach_pct": 30.8
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 12,
+      "orders": 522,
+      "breach_pct": 30.7
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 13,
+      "orders": 485,
+      "breach_pct": 33.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 14,
+      "orders": 413,
+      "breach_pct": 32.7
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 15,
+      "orders": 388,
+      "breach_pct": 34.5
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 16,
+      "orders": 423,
+      "breach_pct": 27.0
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 17,
+      "orders": 527,
+      "breach_pct": 31.1
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 18,
+      "orders": 725,
+      "breach_pct": 27.6
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 19,
+      "orders": 1053,
+      "breach_pct": 78.9
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 20,
+      "orders": 1270,
+      "breach_pct": 78.7
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 21,
+      "orders": 1169,
+      "breach_pct": 76.4
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 22,
+      "orders": 909,
+      "breach_pct": 31.5
+    },
+    {
+      "zone": "HSR Layout",
+      "hr": 23,
+      "orders": 361,
+      "breach_pct": 31.0
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 0,
+      "orders": 95,
+      "breach_pct": 36.8
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 1,
+      "orders": 22,
+      "breach_pct": 31.8
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 2,
+      "orders": 11,
+      "breach_pct": 45.5
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 3,
+      "orders": 9,
+      "breach_pct": 0.0
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 4,
+      "orders": 6,
+      "breach_pct": 16.7
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 5,
+      "orders": 29,
+      "breach_pct": 34.5
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 6,
+      "orders": 93,
+      "breach_pct": 34.4
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 7,
+      "orders": 182,
+      "breach_pct": 35.7
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 8,
+      "orders": 274,
+      "breach_pct": 36.1
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 9,
+      "orders": 299,
+      "breach_pct": 29.4
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 10,
+      "orders": 263,
+      "breach_pct": 34.6
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 11,
+      "orders": 396,
+      "breach_pct": 31.8
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 12,
+      "orders": 447,
+      "breach_pct": 35.3
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 13,
+      "orders": 437,
+      "breach_pct": 35.5
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 14,
+      "orders": 398,
+      "breach_pct": 29.1
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 15,
+      "orders": 369,
+      "breach_pct": 27.4
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 16,
+      "orders": 369,
+      "breach_pct": 29.5
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 17,
+      "orders": 522,
+      "breach_pct": 31.4
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 18,
+      "orders": 635,
+      "breach_pct": 31.5
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 19,
+      "orders": 973,
+      "breach_pct": 47.1
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 20,
+      "orders": 1120,
+      "breach_pct": 43.4
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 21,
+      "orders": 1165,
+      "breach_pct": 44.5
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 22,
+      "orders": 824,
+      "breach_pct": 31.7
+    },
+    {
+      "zone": "Indiranagar",
+      "hr": 23,
+      "orders": 377,
+      "breach_pct": 30.2
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 0,
+      "orders": 49,
+      "breach_pct": 38.8
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 1,
+      "orders": 20,
+      "breach_pct": 40.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 2,
+      "orders": 5,
+      "breach_pct": 40.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 3,
+      "orders": 8,
+      "breach_pct": 25.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 4,
+      "orders": 2,
+      "breach_pct": 50.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 5,
+      "orders": 14,
+      "breach_pct": 14.3
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 6,
+      "orders": 36,
+      "breach_pct": 13.9
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 7,
+      "orders": 96,
+      "breach_pct": 25.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 8,
+      "orders": 121,
+      "breach_pct": 28.9
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 9,
+      "orders": 162,
+      "breach_pct": 37.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 10,
+      "orders": 133,
+      "breach_pct": 33.1
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 11,
+      "orders": 186,
+      "breach_pct": 32.8
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 12,
+      "orders": 252,
+      "breach_pct": 34.1
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 13,
+      "orders": 238,
+      "breach_pct": 31.9
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 14,
+      "orders": 204,
+      "breach_pct": 34.3
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 15,
+      "orders": 209,
+      "breach_pct": 29.7
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 16,
+      "orders": 189,
+      "breach_pct": 38.6
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 17,
+      "orders": 266,
+      "breach_pct": 29.3
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 18,
+      "orders": 326,
+      "breach_pct": 33.1
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 19,
+      "orders": 477,
+      "breach_pct": 44.9
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 20,
+      "orders": 600,
+      "breach_pct": 45.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 21,
+      "orders": 606,
+      "breach_pct": 44.4
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 22,
+      "orders": 437,
+      "breach_pct": 33.0
+    },
+    {
+      "zone": "Jayanagar",
+      "hr": 23,
+      "orders": 191,
+      "breach_pct": 35.1
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 0,
+      "orders": 97,
+      "breach_pct": 28.9
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 1,
+      "orders": 29,
+      "breach_pct": 31.0
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 2,
+      "orders": 10,
+      "breach_pct": 20.0
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 3,
+      "orders": 10,
+      "breach_pct": 20.0
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 4,
+      "orders": 6,
+      "breach_pct": 0.0
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 5,
+      "orders": 26,
+      "breach_pct": 34.6
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 6,
+      "orders": 87,
+      "breach_pct": 31.0
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 7,
+      "orders": 171,
+      "breach_pct": 29.8
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 8,
+      "orders": 252,
+      "breach_pct": 30.2
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 9,
+      "orders": 305,
+      "breach_pct": 28.9
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 10,
+      "orders": 272,
+      "breach_pct": 27.2
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 11,
+      "orders": 395,
+      "breach_pct": 29.6
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 12,
+      "orders": 482,
+      "breach_pct": 29.5
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 13,
+      "orders": 468,
+      "breach_pct": 30.3
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 14,
+      "orders": 394,
+      "breach_pct": 28.4
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 15,
+      "orders": 360,
+      "breach_pct": 31.7
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 16,
+      "orders": 397,
+      "breach_pct": 33.2
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 17,
+      "orders": 426,
+      "breach_pct": 30.3
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 18,
+      "orders": 670,
+      "breach_pct": 31.8
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 19,
+      "orders": 927,
+      "breach_pct": 44.2
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 20,
+      "orders": 1057,
+      "breach_pct": 45.4
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 21,
+      "orders": 1185,
+      "breach_pct": 46.1
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 22,
+      "orders": 880,
+      "breach_pct": 29.9
+    },
+    {
+      "zone": "Koramangala",
+      "hr": 23,
+      "orders": 370,
+      "breach_pct": 29.2
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 0,
+      "orders": 51,
+      "breach_pct": 37.3
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 1,
+      "orders": 16,
+      "breach_pct": 31.3
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 2,
+      "orders": 1,
+      "breach_pct": 0.0
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 3,
+      "orders": 16,
+      "breach_pct": 37.5
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 4,
+      "orders": 5,
+      "breach_pct": 20.0
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 5,
+      "orders": 20,
+      "breach_pct": 40.0
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 6,
+      "orders": 67,
+      "breach_pct": 22.4
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 7,
+      "orders": 117,
+      "breach_pct": 31.6
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 8,
+      "orders": 184,
+      "breach_pct": 27.7
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 9,
+      "orders": 190,
+      "breach_pct": 30.0
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 10,
+      "orders": 162,
+      "breach_pct": 33.3
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 11,
+      "orders": 220,
+      "breach_pct": 28.2
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 12,
+      "orders": 290,
+      "breach_pct": 27.9
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 13,
+      "orders": 282,
+      "breach_pct": 35.8
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 14,
+      "orders": 229,
+      "breach_pct": 29.3
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 15,
+      "orders": 236,
+      "breach_pct": 32.6
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 16,
+      "orders": 229,
+      "breach_pct": 32.8
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 17,
+      "orders": 299,
+      "breach_pct": 32.1
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 18,
+      "orders": 449,
+      "breach_pct": 31.8
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 19,
+      "orders": 606,
+      "breach_pct": 42.6
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 20,
+      "orders": 748,
+      "breach_pct": 43.7
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 21,
+      "orders": 753,
+      "breach_pct": 45.8
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 22,
+      "orders": 516,
+      "breach_pct": 33.3
+    },
+    {
+      "zone": "RR Nagar",
+      "hr": 23,
+      "orders": 227,
+      "breach_pct": 26.0
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 0,
+      "orders": 67,
+      "breach_pct": 32.8
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 1,
+      "orders": 17,
+      "breach_pct": 23.5
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 2,
+      "orders": 5,
+      "breach_pct": 20.0
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 3,
+      "orders": 3,
+      "breach_pct": 66.7
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 4,
+      "orders": 2,
+      "breach_pct": 100.0
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 5,
+      "orders": 11,
+      "breach_pct": 54.5
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 6,
+      "orders": 65,
+      "breach_pct": 30.8
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 7,
+      "orders": 130,
+      "breach_pct": 33.1
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 8,
+      "orders": 209,
+      "breach_pct": 25.8
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 9,
+      "orders": 203,
+      "breach_pct": 30.0
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 10,
+      "orders": 230,
+      "breach_pct": 34.3
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 11,
+      "orders": 278,
+      "breach_pct": 28.8
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 12,
+      "orders": 330,
+      "breach_pct": 30.0
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 13,
+      "orders": 340,
+      "breach_pct": 34.4
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 14,
+      "orders": 246,
+      "breach_pct": 33.3
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 15,
+      "orders": 262,
+      "breach_pct": 32.8
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 16,
+      "orders": 268,
+      "breach_pct": 31.7
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 17,
+      "orders": 323,
+      "breach_pct": 29.4
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 18,
+      "orders": 481,
+      "breach_pct": 27.9
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 19,
+      "orders": 667,
+      "breach_pct": 80.1
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 20,
+      "orders": 799,
+      "breach_pct": 76.1
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 21,
+      "orders": 785,
+      "breach_pct": 77.8
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 22,
+      "orders": 568,
+      "breach_pct": 32.0
+    },
+    {
+      "zone": "Whitefield",
+      "hr": 23,
+      "orders": 260,
+      "breach_pct": 35.4
+    }
+  ],
+  "pareto": [
+    {
+      "profit_decile": 1,
+      "users_in_decile": 1200,
+      "avg_orders": 9.6,
+      "decile_total_cm1": 602897.0,
+      "avg_cm1_per_user": 502.41,
+      "cumulative_cm1_pct": 37.1
+    },
+    {
+      "profit_decile": 2,
+      "users_in_decile": 1200,
+      "avg_orders": 6.9,
+      "decile_total_cm1": 366435.0,
+      "avg_cm1_per_user": 305.36,
+      "cumulative_cm1_pct": 59.7
+    },
+    {
+      "profit_decile": 3,
+      "users_in_decile": 1200,
+      "avg_orders": 5.4,
+      "decile_total_cm1": 251034.0,
+      "avg_cm1_per_user": 209.2,
+      "cumulative_cm1_pct": 75.1
+    },
+    {
+      "profit_decile": 4,
+      "users_in_decile": 1200,
+      "avg_orders": 4.2,
+      "decile_total_cm1": 172278.0,
+      "avg_cm1_per_user": 143.56,
+      "cumulative_cm1_pct": 85.8
+    },
+    {
+      "profit_decile": 5,
+      "users_in_decile": 1200,
+      "avg_orders": 3.2,
+      "decile_total_cm1": 111555.0,
+      "avg_cm1_per_user": 92.96,
+      "cumulative_cm1_pct": 92.6
+    },
+    {
+      "profit_decile": 6,
+      "users_in_decile": 1200,
+      "avg_orders": 2.1,
+      "decile_total_cm1": 71447.0,
+      "avg_cm1_per_user": 59.54,
+      "cumulative_cm1_pct": 97.0
+    },
+    {
+      "profit_decile": 7,
+      "users_in_decile": 1200,
+      "avg_orders": 1.5,
+      "decile_total_cm1": 48218.0,
+      "avg_cm1_per_user": 40.18,
+      "cumulative_cm1_pct": 100.0
+    },
+    {
+      "profit_decile": 8,
+      "users_in_decile": 1200,
+      "avg_orders": 1.5,
+      "decile_total_cm1": 29765.0,
+      "avg_cm1_per_user": 24.8,
+      "cumulative_cm1_pct": 101.8
+    },
+    {
+      "profit_decile": 9,
+      "users_in_decile": 1200,
+      "avg_orders": 1.5,
+      "decile_total_cm1": 9858.0,
+      "avg_cm1_per_user": 8.21,
+      "cumulative_cm1_pct": 102.4
+    },
+    {
+      "profit_decile": 10,
+      "users_in_decile": 1200,
+      "avg_orders": 2.4,
+      "decile_total_cm1": -39578.0,
+      "avg_cm1_per_user": -32.98,
+      "cumulative_cm1_pct": 102.4
+    }
+  ],
+  "channels": [
+    {
+      "acquisition_channel": "Organic",
+      "acquired_users": 3543,
+      "activated_users": 3543,
+      "repeat_buyer_pct": 71.7,
+      "avg_orders_per_user": 4.74,
+      "avg_ltv_cm1_per_user": 174.06,
+      "channel_total_cm1": 616704.0
+    },
+    {
+      "acquisition_channel": "Referral",
+      "acquired_users": 1835,
+      "activated_users": 1835,
+      "repeat_buyer_pct": 76.6,
+      "avg_orders_per_user": 5.73,
+      "avg_ltv_cm1_per_user": 209.82,
+      "channel_total_cm1": 385027.0
+    },
+    {
+      "acquisition_channel": "Search_Ad",
+      "acquired_users": 2831,
+      "activated_users": 2831,
+      "repeat_buyer_pct": 56.0,
+      "avg_orders_per_user": 3.43,
+      "avg_ltv_cm1_per_user": 125.18,
+      "channel_total_cm1": 354390.0
+    },
+    {
+      "acquisition_channel": "Instagram_Ad",
+      "acquired_users": 3791,
+      "activated_users": 3791,
+      "repeat_buyer_pct": 41.2,
+      "avg_orders_per_user": 2.36,
+      "avg_ltv_cm1_per_user": 70.64,
+      "channel_total_cm1": 267788.0
+    }
+  ],
+  "sampleOrders": [
+    {
+      "order_id": 41474,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-10-01 20:58:28",
+      "order_status": "delivered",
+      "basket_value": 250.0,
+      "product_margin": 65.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 17.1,
+      "rating": 2,
+      "net_cm1": 56.5
+    },
+    {
+      "order_id": 27191,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-08-08 18:39:03",
+      "order_status": "delivered",
+      "basket_value": 378.0,
+      "product_margin": 66.2,
+      "discount_amount": 38.0,
+      "delivery_time_mins": 5.0,
+      "rating": 5,
+      "net_cm1": -6.8
+    },
+    {
+      "order_id": 19609,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-07-04 22:18:04",
+      "order_status": "delivered",
+      "basket_value": 177.0,
+      "product_margin": 39.7,
+      "discount_amount": 18.0,
+      "delivery_time_mins": 6.1,
+      "rating": 5,
+      "net_cm1": 12.7
+    },
+    {
+      "order_id": 19532,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-07-04 18:34:07",
+      "order_status": "delivered",
+      "basket_value": 458.0,
+      "product_margin": 92.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 9.3,
+      "rating": 5,
+      "net_cm1": 57.2
+    },
+    {
+      "order_id": 36282,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-13 18:31:49",
+      "order_status": "delivered",
+      "basket_value": 247.0,
+      "product_margin": 55.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.1,
+      "rating": 4,
+      "net_cm1": 45.2
+    },
+    {
+      "order_id": 37465,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-17 21:31:35",
+      "order_status": "delivered",
+      "basket_value": 99.0,
+      "product_margin": 16.8,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 17.5,
+      "rating": 3,
+      "net_cm1": -43.2
+    },
+    {
+      "order_id": 20826,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-07-10 21:46:54",
+      "order_status": "delivered",
+      "basket_value": 147.0,
+      "product_margin": 30.8,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 5.0,
+      "rating": 5,
+      "net_cm1": -29.2
+    },
+    {
+      "order_id": 334,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-01-13 21:20:41",
+      "order_status": "delivered",
+      "basket_value": 269.0,
+      "product_margin": 64.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 18.5,
+      "rating": 1,
+      "net_cm1": 29.5
+    },
+    {
+      "order_id": 23450,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-07-22 18:48:47",
+      "order_status": "delivered",
+      "basket_value": 275.0,
+      "product_margin": 77.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 8.9,
+      "rating": 5,
+      "net_cm1": 42.0
+    },
+    {
+      "order_id": 38286,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-20 21:45:31",
+      "order_status": "delivered",
+      "basket_value": 217.0,
+      "product_margin": 30.7,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 19.1,
+      "rating": 5,
+      "net_cm1": -54.3
+    },
+    {
+      "order_id": 30283,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-08-21 14:59:33",
+      "order_status": "delivered",
+      "basket_value": 132.0,
+      "product_margin": 25.3,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 8.9,
+      "rating": 5,
+      "net_cm1": -34.7
+    },
+    {
+      "order_id": 43364,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-10-07 23:44:57",
+      "order_status": "delivered",
+      "basket_value": 112.0,
+      "product_margin": 18.1,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 5.8,
+      "rating": 5,
+      "net_cm1": 9.1
+    },
+    {
+      "order_id": 33008,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-09-01 12:13:35",
+      "order_status": "delivered",
+      "basket_value": 183.0,
+      "product_margin": 40.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 8.6,
+      "rating": 5,
+      "net_cm1": 25.2
+    },
+    {
+      "order_id": 10102,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-05-08 12:32:57",
+      "order_status": "delivered",
+      "basket_value": 544.0,
+      "product_margin": 112.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 6.9,
+      "rating": 5,
+      "net_cm1": 77.5
+    },
+    {
+      "order_id": 13998,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-06-03 22:46:30",
+      "order_status": "delivered",
+      "basket_value": 386.0,
+      "product_margin": 87.9,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 9.9,
+      "rating": 5,
+      "net_cm1": 47.9
+    },
+    {
+      "order_id": 12004,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-05-22 12:05:22",
+      "order_status": "delivered",
+      "basket_value": 231.0,
+      "product_margin": 35.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.1,
+      "rating": 5,
+      "net_cm1": 25.5
+    },
+    {
+      "order_id": 6465,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-04-10 15:10:23",
+      "order_status": "delivered",
+      "basket_value": 183.0,
+      "product_margin": 36.8,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 9.9,
+      "rating": 5,
+      "net_cm1": -23.2
+    },
+    {
+      "order_id": 36844,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-15 19:37:56",
+      "order_status": "delivered",
+      "basket_value": 248.0,
+      "product_margin": 50.1,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 19.2,
+      "rating": 4,
+      "net_cm1": -34.9
+    },
+    {
+      "order_id": 44342,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-10-11 12:39:13",
+      "order_status": "delivered",
+      "basket_value": 488.0,
+      "product_margin": 95.8,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 14.1,
+      "rating": 5,
+      "net_cm1": 20.8
+    },
+    {
+      "order_id": 23055,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-07-20 20:29:58",
+      "order_status": "delivered",
+      "basket_value": 374.0,
+      "product_margin": 95.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.6,
+      "rating": 5,
+      "net_cm1": 60.3
+    },
+    {
+      "order_id": 18081,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-06-26 20:59:57",
+      "order_status": "delivered",
+      "basket_value": 152.0,
+      "product_margin": 27.6,
+      "discount_amount": 15.0,
+      "delivery_time_mins": 10.9,
+      "rating": 5,
+      "net_cm1": 3.6
+    },
+    {
+      "order_id": 37220,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-16 22:19:13",
+      "order_status": "cancelled_stockout",
+      "basket_value": 115.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 30317,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-08-21 17:03:19",
+      "order_status": "delivered",
+      "basket_value": 405.0,
+      "product_margin": 64.8,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 10.5,
+      "rating": 4,
+      "net_cm1": -9.2
+    },
+    {
+      "order_id": 31444,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-08-26 00:35:16",
+      "order_status": "delivered",
+      "basket_value": 389.0,
+      "product_margin": 88.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.9,
+      "rating": 5,
+      "net_cm1": 54.8
+    },
+    {
+      "order_id": 38976,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-23 16:23:10",
+      "order_status": "delivered",
+      "basket_value": 242.0,
+      "product_margin": 50.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.3,
+      "rating": 3,
+      "net_cm1": 40.2
+    },
+    {
+      "order_id": 18130,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-06-27 01:44:04",
+      "order_status": "delivered",
+      "basket_value": 265.0,
+      "product_margin": 50.3,
+      "discount_amount": 26.0,
+      "delivery_time_mins": 11.8,
+      "rating": 5,
+      "net_cm1": 9.3
+    },
+    {
+      "order_id": 1386,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-02-07 19:25:27",
+      "order_status": "delivered",
+      "basket_value": 332.0,
+      "product_margin": 70.1,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 15.1,
+      "rating": 5,
+      "net_cm1": 35.1
+    },
+    {
+      "order_id": 38364,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-09-21 09:32:16",
+      "order_status": "delivered",
+      "basket_value": 514.0,
+      "product_margin": 89.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.3,
+      "rating": 5,
+      "net_cm1": 54.2
+    },
+    {
+      "order_id": 9868,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-05-06 19:17:06",
+      "order_status": "delivered",
+      "basket_value": 268.0,
+      "product_margin": 53.8,
+      "discount_amount": 27.0,
+      "delivery_time_mins": 5.6,
+      "rating": 5,
+      "net_cm1": 16.8
+    },
+    {
+      "order_id": 37706,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-09-18 20:19:21",
+      "order_status": "cancelled_stockout",
+      "basket_value": 453.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 6450,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-04-10 12:38:22",
+      "order_status": "delivered",
+      "basket_value": 289.0,
+      "product_margin": 54.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 8.3,
+      "rating": 4,
+      "net_cm1": 44.8
+    },
+    {
+      "order_id": 32312,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-08-29 16:28:14",
+      "order_status": "delivered",
+      "basket_value": 305.0,
+      "product_margin": 67.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 16.5,
+      "rating": 2,
+      "net_cm1": 32.3
+    },
+    {
+      "order_id": 10870,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-05-14 00:38:22",
+      "order_status": "delivered",
+      "basket_value": 553.0,
+      "product_margin": 125.6,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.8,
+      "rating": 5,
+      "net_cm1": 90.6
+    },
+    {
+      "order_id": 22874,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-07-19 22:37:35",
+      "order_status": "delivered",
+      "basket_value": 187.0,
+      "product_margin": 35.7,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 9.4,
+      "rating": 5,
+      "net_cm1": -24.3
+    },
+    {
+      "order_id": 15205,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-06-11 09:11:49",
+      "order_status": "delivered",
+      "basket_value": 253.0,
+      "product_margin": 53.4,
+      "discount_amount": 25.0,
+      "delivery_time_mins": 7.0,
+      "rating": 5,
+      "net_cm1": -6.6
+    },
+    {
+      "order_id": 17222,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-06-22 14:14:43",
+      "order_status": "delivered",
+      "basket_value": 364.0,
+      "product_margin": 72.9,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 9.5,
+      "rating": 5,
+      "net_cm1": 37.9
+    },
+    {
+      "order_id": 11783,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-05-20 20:19:12",
+      "order_status": "delivered",
+      "basket_value": 239.0,
+      "product_margin": 54.6,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.4,
+      "rating": 4,
+      "net_cm1": 44.6
+    },
+    {
+      "order_id": 26427,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-08-05 12:01:51",
+      "order_status": "delivered",
+      "basket_value": 485.0,
+      "product_margin": 92.4,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 7.2,
+      "rating": 4,
+      "net_cm1": 52.4
+    },
+    {
+      "order_id": 28475,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-08-14 06:27:55",
+      "order_status": "delivered",
+      "basket_value": 429.0,
+      "product_margin": 92.1,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 8.4,
+      "rating": 5,
+      "net_cm1": 17.1
+    },
+    {
+      "order_id": 21938,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-07-15 21:36:49",
+      "order_status": "delivered",
+      "basket_value": 509.0,
+      "product_margin": 76.6,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 7.5,
+      "rating": 5,
+      "net_cm1": 41.6
+    },
+    {
+      "order_id": 35562,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-10 22:06:11",
+      "order_status": "delivered",
+      "basket_value": 333.0,
+      "product_margin": 68.6,
+      "discount_amount": 33.0,
+      "delivery_time_mins": 17.1,
+      "rating": 4,
+      "net_cm1": 0.6
+    },
+    {
+      "order_id": 48275,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-10-24 21:33:36",
+      "order_status": "cancelled_stockout",
+      "basket_value": 268.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 31777,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-08-27 15:19:53",
+      "order_status": "delivered",
+      "basket_value": 322.0,
+      "product_margin": 91.9,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.5,
+      "rating": 2,
+      "net_cm1": 56.9
+    },
+    {
+      "order_id": 21610,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-07-14 13:24:00",
+      "order_status": "delivered",
+      "basket_value": 169.0,
+      "product_margin": 35.4,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 12.0,
+      "rating": 2,
+      "net_cm1": 25.4
+    },
+    {
+      "order_id": 13131,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-05-29 18:01:18",
+      "order_status": "delivered",
+      "basket_value": 256.0,
+      "product_margin": 57.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 8.9,
+      "rating": 4,
+      "net_cm1": 22.8
+    },
+    {
+      "order_id": 45618,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-10-15 20:18:54",
+      "order_status": "delivered",
+      "basket_value": 306.0,
+      "product_margin": 57.6,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 16.8,
+      "rating": 2,
+      "net_cm1": 22.6
+    },
+    {
+      "order_id": 32226,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-08-29 07:32:41",
+      "order_status": "delivered",
+      "basket_value": 509.0,
+      "product_margin": 120.6,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 12.6,
+      "rating": 4,
+      "net_cm1": 80.6
+    },
+    {
+      "order_id": 28383,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-08-13 20:35:59",
+      "order_status": "delivered",
+      "basket_value": 759.0,
+      "product_margin": 149.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 17.6,
+      "rating": 4,
+      "net_cm1": 109.3
+    },
+    {
+      "order_id": 3321,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-03-08 12:03:06",
+      "order_status": "delivered",
+      "basket_value": 155.0,
+      "product_margin": 32.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.6,
+      "rating": 5,
+      "net_cm1": 22.0
+    },
+    {
+      "order_id": 32497,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-08-30 11:20:00",
+      "order_status": "delivered",
+      "basket_value": 300.0,
+      "product_margin": 64.7,
+      "discount_amount": 30.0,
+      "delivery_time_mins": 11.3,
+      "rating": 3,
+      "net_cm1": -0.3
+    },
+    {
+      "order_id": 48149,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-10-24 14:59:21",
+      "order_status": "delivered",
+      "basket_value": 297.0,
+      "product_margin": 70.2,
+      "discount_amount": 30.0,
+      "delivery_time_mins": 5.9,
+      "rating": 5,
+      "net_cm1": 30.2
+    },
+    {
+      "order_id": 27981,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-08-12 10:15:50",
+      "order_status": "delivered",
+      "basket_value": 242.0,
+      "product_margin": 43.5,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 12.5,
+      "rating": 4,
+      "net_cm1": -41.5
+    },
+    {
+      "order_id": 49962,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-10-31 19:34:41",
+      "order_status": "delivered",
+      "basket_value": 170.0,
+      "product_margin": 42.2,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 13.6,
+      "rating": 5,
+      "net_cm1": -17.8
+    },
+    {
+      "order_id": 41149,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-09-30 20:12:06",
+      "order_status": "delivered",
+      "basket_value": 527.0,
+      "product_margin": 108.1,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.7,
+      "rating": 4,
+      "net_cm1": 74.1
+    },
+    {
+      "order_id": 46060,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-10-17 14:07:35",
+      "order_status": "cancelled_stockout",
+      "basket_value": 253.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 47137,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-10-20 23:31:48",
+      "order_status": "delivered",
+      "basket_value": 146.0,
+      "product_margin": 34.7,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 12.5,
+      "rating": 5,
+      "net_cm1": 19.7
+    },
+    {
+      "order_id": 42553,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-10-05 13:59:35",
+      "order_status": "delivered",
+      "basket_value": 366.0,
+      "product_margin": 75.2,
+      "discount_amount": 37.0,
+      "delivery_time_mins": 10.3,
+      "rating": 5,
+      "net_cm1": 4.2
+    },
+    {
+      "order_id": 33982,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-04 23:25:16",
+      "order_status": "delivered",
+      "basket_value": 301.0,
+      "product_margin": 81.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.0,
+      "rating": 5,
+      "net_cm1": 46.3
+    },
+    {
+      "order_id": 33273,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-02 15:08:02",
+      "order_status": "delivered",
+      "basket_value": 206.0,
+      "product_margin": 44.0,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 9.9,
+      "rating": 5,
+      "net_cm1": -41.0
+    },
+    {
+      "order_id": 8853,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-04-29 12:16:10",
+      "order_status": "cancelled_customer",
+      "basket_value": 618.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 41210,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-30 21:44:36",
+      "order_status": "delivered",
+      "basket_value": 442.0,
+      "product_margin": 88.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 7.7,
+      "rating": 5,
+      "net_cm1": 53.0
+    },
+    {
+      "order_id": 34414,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-09-06 19:43:18",
+      "order_status": "delivered",
+      "basket_value": 1057.0,
+      "product_margin": 137.5,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 17.2,
+      "rating": 4,
+      "net_cm1": 63.5
+    },
+    {
+      "order_id": 30544,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-08-22 17:15:32",
+      "order_status": "delivered",
+      "basket_value": 375.0,
+      "product_margin": 85.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 7.3,
+      "rating": 5,
+      "net_cm1": 50.8
+    },
+    {
+      "order_id": 599,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-01-21 08:50:16",
+      "order_status": "delivered",
+      "basket_value": 121.0,
+      "product_margin": 22.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 8.5,
+      "rating": 5,
+      "net_cm1": 7.8
+    },
+    {
+      "order_id": 25749,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-08-02 11:42:45",
+      "order_status": "cancelled_customer",
+      "basket_value": 276.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 18969,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-07-01 19:40:03",
+      "order_status": "delivered",
+      "basket_value": 352.0,
+      "product_margin": 76.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.7,
+      "rating": 2,
+      "net_cm1": 41.0
+    },
+    {
+      "order_id": 10107,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-05-08 13:32:20",
+      "order_status": "delivered",
+      "basket_value": 315.0,
+      "product_margin": 60.0,
+      "discount_amount": 32.0,
+      "delivery_time_mins": 14.7,
+      "rating": 4,
+      "net_cm1": -7.0
+    },
+    {
+      "order_id": 6664,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-04-12 08:12:43",
+      "order_status": "delivered",
+      "basket_value": 683.0,
+      "product_margin": 129.5,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 9.8,
+      "rating": 5,
+      "net_cm1": 54.5
+    },
+    {
+      "order_id": 394,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-01-15 14:58:18",
+      "order_status": "delivered",
+      "basket_value": 763.0,
+      "product_margin": 161.6,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.2,
+      "rating": 5,
+      "net_cm1": 126.6
+    },
+    {
+      "order_id": 45246,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-10-14 14:51:05",
+      "order_status": "delivered",
+      "basket_value": 261.0,
+      "product_margin": 40.4,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.9,
+      "rating": 4,
+      "net_cm1": 31.4
+    },
+    {
+      "order_id": 15606,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-06-13 19:21:33",
+      "order_status": "delivered",
+      "basket_value": 489.0,
+      "product_margin": 100.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.0,
+      "rating": 5,
+      "net_cm1": 65.8
+    },
+    {
+      "order_id": 8711,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-04-28 14:19:34",
+      "order_status": "delivered",
+      "basket_value": 264.0,
+      "product_margin": 48.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 8.3,
+      "rating": 5,
+      "net_cm1": 33.0
+    },
+    {
+      "order_id": 39572,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-09-25 17:41:37",
+      "order_status": "delivered",
+      "basket_value": 449.0,
+      "product_margin": 104.6,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 11.5,
+      "rating": 4,
+      "net_cm1": 30.6
+    },
+    {
+      "order_id": 21840,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-07-15 16:24:49",
+      "order_status": "delivered",
+      "basket_value": 262.0,
+      "product_margin": 63.7,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 15.1,
+      "rating": 4,
+      "net_cm1": 53.7
+    },
+    {
+      "order_id": 22458,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-07-18 08:49:10",
+      "order_status": "cancelled_stockout",
+      "basket_value": 265.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 11511,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-05-18 21:42:01",
+      "order_status": "delivered",
+      "basket_value": 401.0,
+      "product_margin": 87.4,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 9.0,
+      "rating": 5,
+      "net_cm1": 7.4
+    },
+    {
+      "order_id": 9766,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-05-05 21:59:02",
+      "order_status": "delivered",
+      "basket_value": 237.0,
+      "product_margin": 37.0,
+      "discount_amount": 24.0,
+      "delivery_time_mins": 9.8,
+      "rating": 4,
+      "net_cm1": -22.0
+    },
+    {
+      "order_id": 3451,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-03-09 19:51:14",
+      "order_status": "delivered",
+      "basket_value": 222.0,
+      "product_margin": 53.4,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.7,
+      "rating": 2,
+      "net_cm1": 38.4
+    },
+    {
+      "order_id": 33784,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-09-04 13:03:13",
+      "order_status": "delivered",
+      "basket_value": 120.0,
+      "product_margin": 26.1,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.3,
+      "rating": 5,
+      "net_cm1": 11.1
+    },
+    {
+      "order_id": 29979,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-08-20 09:44:43",
+      "order_status": "delivered",
+      "basket_value": 239.0,
+      "product_margin": 52.7,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 13.6,
+      "rating": 5,
+      "net_cm1": -32.3
+    },
+    {
+      "order_id": 34382,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-06 18:17:59",
+      "order_status": "delivered",
+      "basket_value": 328.0,
+      "product_margin": 67.7,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 9.2,
+      "rating": 3,
+      "net_cm1": 32.7
+    },
+    {
+      "order_id": 9901,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-05-06 21:41:39",
+      "order_status": "delivered",
+      "basket_value": 213.0,
+      "product_margin": 37.5,
+      "discount_amount": 21.0,
+      "delivery_time_mins": 18.2,
+      "rating": 3,
+      "net_cm1": 1.5
+    },
+    {
+      "order_id": 47162,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-10-21 08:02:17",
+      "order_status": "delivered",
+      "basket_value": 290.0,
+      "product_margin": 71.9,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 15.9,
+      "rating": 4,
+      "net_cm1": 62.9
+    },
+    {
+      "order_id": 22120,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-07-16 20:00:40",
+      "order_status": "delivered",
+      "basket_value": 231.0,
+      "product_margin": 55.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 17.9,
+      "rating": 4,
+      "net_cm1": 46.3
+    },
+    {
+      "order_id": 1514,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-02-09 21:25:29",
+      "order_status": "delivered",
+      "basket_value": 393.0,
+      "product_margin": 85.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.1,
+      "rating": 5,
+      "net_cm1": 50.2
+    },
+    {
+      "order_id": 29147,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-08-16 20:36:51",
+      "order_status": "delivered",
+      "basket_value": 458.0,
+      "product_margin": 100.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 15.5,
+      "rating": 1,
+      "net_cm1": 66.2
+    },
+    {
+      "order_id": 30963,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-08-24 06:31:01",
+      "order_status": "delivered",
+      "basket_value": 265.0,
+      "product_margin": 67.7,
+      "discount_amount": 26.0,
+      "delivery_time_mins": 8.7,
+      "rating": 3,
+      "net_cm1": 31.7
+    },
+    {
+      "order_id": 35510,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-09-10 20:07:19",
+      "order_status": "delivered",
+      "basket_value": 461.0,
+      "product_margin": 99.1,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 7.6,
+      "rating": 5,
+      "net_cm1": 24.1
+    },
+    {
+      "order_id": 26857,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-08-07 09:01:31",
+      "order_status": "delivered",
+      "basket_value": 513.0,
+      "product_margin": 97.9,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.4,
+      "rating": 5,
+      "net_cm1": 62.9
+    },
+    {
+      "order_id": 13937,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-06-03 18:48:47",
+      "order_status": "delivered",
+      "basket_value": 310.0,
+      "product_margin": 55.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.3,
+      "rating": 5,
+      "net_cm1": 20.5
+    },
+    {
+      "order_id": 6555,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-04-11 10:06:50",
+      "order_status": "delivered",
+      "basket_value": 584.0,
+      "product_margin": 144.4,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 10.0,
+      "rating": 2,
+      "net_cm1": 70.4
+    },
+    {
+      "order_id": 32209,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-08-28 23:10:36",
+      "order_status": "cancelled_stockout",
+      "basket_value": 463.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 39004,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-23 18:15:22",
+      "order_status": "delivered",
+      "basket_value": 141.0,
+      "product_margin": 36.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 15.4,
+      "rating": 1,
+      "net_cm1": 26.3
+    },
+    {
+      "order_id": 4950,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-03-26 21:39:14",
+      "order_status": "delivered",
+      "basket_value": 336.0,
+      "product_margin": 84.4,
+      "discount_amount": 34.0,
+      "delivery_time_mins": 10.9,
+      "rating": 5,
+      "net_cm1": 15.4
+    },
+    {
+      "order_id": 23441,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-07-22 18:16:13",
+      "order_status": "delivered",
+      "basket_value": 482.0,
+      "product_margin": 109.7,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 6.9,
+      "rating": 2,
+      "net_cm1": 74.7
+    },
+    {
+      "order_id": 32417,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-08-29 21:44:43",
+      "order_status": "delivered",
+      "basket_value": 318.0,
+      "product_margin": 64.6,
+      "discount_amount": 32.0,
+      "delivery_time_mins": 7.5,
+      "rating": 5,
+      "net_cm1": -1.4
+    },
+    {
+      "order_id": 34862,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-09-08 12:34:06",
+      "order_status": "cancelled_stockout",
+      "basket_value": 509.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 24687,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-07-28 13:28:22",
+      "order_status": "delivered",
+      "basket_value": 321.0,
+      "product_margin": 56.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.4,
+      "rating": 5,
+      "net_cm1": 21.0
+    },
+    {
+      "order_id": 36220,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-09-13 13:39:18",
+      "order_status": "cancelled_stockout",
+      "basket_value": 533.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 2396,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-02-23 09:20:09",
+      "order_status": "delivered",
+      "basket_value": 217.0,
+      "product_margin": 43.1,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 10.9,
+      "rating": 4,
+      "net_cm1": 33.1
+    },
+    {
+      "order_id": 39854,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-09-26 15:10:51",
+      "order_status": "delivered",
+      "basket_value": 1097.0,
+      "product_margin": 161.1,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 9.4,
+      "rating": 5,
+      "net_cm1": 126.1
+    },
+    {
+      "order_id": 41695,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-10-02 18:13:29",
+      "order_status": "delivered",
+      "basket_value": 343.0,
+      "product_margin": 76.7,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.0,
+      "rating": 4,
+      "net_cm1": 42.7
+    },
+    {
+      "order_id": 45405,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-10-14 22:22:13",
+      "order_status": "delivered",
+      "basket_value": 259.0,
+      "product_margin": 67.7,
+      "discount_amount": 26.0,
+      "delivery_time_mins": 35.9,
+      "rating": 1,
+      "net_cm1": 31.7
+    },
+    {
+      "order_id": 16923,
+      "zone": "RR Nagar",
+      "order_timestamp": "2026-06-20 20:26:31",
+      "order_status": "delivered",
+      "basket_value": 140.0,
+      "product_margin": 21.6,
+      "discount_amount": 14.0,
+      "delivery_time_mins": 11.4,
+      "rating": 5,
+      "net_cm1": -1.4
+    },
+    {
+      "order_id": 16545,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-06-18 20:49:34",
+      "order_status": "delivered",
+      "basket_value": 497.0,
+      "product_margin": 105.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.9,
+      "rating": 5,
+      "net_cm1": 70.0
+    },
+    {
+      "order_id": 22917,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-07-20 09:50:28",
+      "order_status": "delivered",
+      "basket_value": 725.0,
+      "product_margin": 127.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 15.4,
+      "rating": 4,
+      "net_cm1": 92.8
+    },
+    {
+      "order_id": 30716,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-08-23 07:04:35",
+      "order_status": "delivered",
+      "basket_value": 499.0,
+      "product_margin": 118.7,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 10.4,
+      "rating": 4,
+      "net_cm1": 43.7
+    },
+    {
+      "order_id": 3233,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-03-06 21:53:06",
+      "order_status": "delivered",
+      "basket_value": 538.0,
+      "product_margin": 93.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 6.6,
+      "rating": 5,
+      "net_cm1": 59.3
+    },
+    {
+      "order_id": 48272,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-10-24 21:30:35",
+      "order_status": "cancelled_stockout",
+      "basket_value": 156.0,
+      "product_margin": 0.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": null,
+      "rating": null,
+      "net_cm1": 0.0
+    },
+    {
+      "order_id": 17400,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-06-23 11:44:35",
+      "order_status": "delivered",
+      "basket_value": 176.0,
+      "product_margin": 41.0,
+      "discount_amount": 50.0,
+      "delivery_time_mins": 7.2,
+      "rating": 5,
+      "net_cm1": -19.0
+    },
+    {
+      "order_id": 43412,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-10-08 11:26:57",
+      "order_status": "delivered",
+      "basket_value": 400.0,
+      "product_margin": 55.8,
+      "discount_amount": 40.0,
+      "delivery_time_mins": 12.3,
+      "rating": 5,
+      "net_cm1": -19.2
+    },
+    {
+      "order_id": 46480,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-10-18 20:21:45",
+      "order_status": "delivered",
+      "basket_value": 262.0,
+      "product_margin": 41.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 13.1,
+      "rating": 2,
+      "net_cm1": 6.5
+    },
+    {
+      "order_id": 43557,
+      "zone": "Jayanagar",
+      "order_timestamp": "2026-10-08 19:36:30",
+      "order_status": "delivered",
+      "basket_value": 237.0,
+      "product_margin": 60.5,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 11.9,
+      "rating": 4,
+      "net_cm1": 51.5
+    },
+    {
+      "order_id": 12766,
+      "zone": "Whitefield",
+      "order_timestamp": "2026-05-27 13:22:19",
+      "order_status": "delivered",
+      "basket_value": 175.0,
+      "product_margin": 41.0,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 16.4,
+      "rating": 3,
+      "net_cm1": 26.0
+    },
+    {
+      "order_id": 20395,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-07-08 22:17:23",
+      "order_status": "delivered",
+      "basket_value": 585.0,
+      "product_margin": 131.2,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 9.2,
+      "rating": 4,
+      "net_cm1": 96.2
+    },
+    {
+      "order_id": 49992,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-10-31 22:30:50",
+      "order_status": "delivered",
+      "basket_value": 252.0,
+      "product_margin": 49.8,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.3,
+      "rating": 4,
+      "net_cm1": 39.8
+    },
+    {
+      "order_id": 1904,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-02-16 12:11:14",
+      "order_status": "delivered",
+      "basket_value": 325.0,
+      "product_margin": 57.6,
+      "discount_amount": 32.0,
+      "delivery_time_mins": 15.8,
+      "rating": 5,
+      "net_cm1": -9.4
+    },
+    {
+      "order_id": 14527,
+      "zone": "Koramangala",
+      "order_timestamp": "2026-06-07 08:50:56",
+      "order_status": "delivered",
+      "basket_value": 515.0,
+      "product_margin": 117.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 14.7,
+      "rating": 5,
+      "net_cm1": 82.3
+    },
+    {
+      "order_id": 39977,
+      "zone": "Indiranagar",
+      "order_timestamp": "2026-09-26 21:00:34",
+      "order_status": "delivered",
+      "basket_value": 168.0,
+      "product_margin": 34.9,
+      "discount_amount": 17.0,
+      "delivery_time_mins": 11.6,
+      "rating": 4,
+      "net_cm1": 7.9
+    },
+    {
+      "order_id": 7931,
+      "zone": "HSR Layout",
+      "order_timestamp": "2026-04-22 18:10:35",
+      "order_status": "delivered",
+      "basket_value": 179.0,
+      "product_margin": 30.3,
+      "discount_amount": 0.0,
+      "delivery_time_mins": 7.1,
+      "rating": 5,
+      "net_cm1": 20.3
+    }
+  ]
+}
