@@ -1,20 +1,17 @@
 ﻿import React, { useState } from 'react';
-import { Sliders, FlaskConical, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { Sliders, FlaskConical } from 'lucide-react';
 
 export default function SimulatorAndAB() {
-  // Operational Simulator State
   const [freeDelivMin, setFreeDelivMin] = useState(199);
   const [promoCap, setPromoCap] = useState(50);
   const [targetStockout, setTargetStockout] = useState(15.7);
   const [flexRiders, setFlexRiders] = useState(0);
 
-  // A/B Test Power & Sample Size State
   const [baselineConv, setBaselineConv] = useState(14.5);
   const [mdePct, setMdePct] = useState(1.2);
   const [powerLevel, setPowerLevel] = useState(80);
   const [dailyUsers, setDailyUsers] = useState(1850);
 
-  // Turnaround Math
   const promoSavings = (50 - promoCap) * 1470 + (freeDelivMin > 199 ? ((freeDelivMin - 199) / 100) * 48500 : 0);
   const recoveredOrders = Math.round(((15.7 - targetStockout) / 100) * 12257);
   const stockoutRecovery = recoveredOrders * 34;
@@ -23,7 +20,6 @@ export default function SimulatorAndAB() {
   const projectedNetProfit = -155931 + totalLift;
   const annualizedImpact = Math.round((totalLift / 10) * 12);
 
-  // Two-Proportion Z-Test Sample Size Formula (alpha = 0.05 two-tailed)
   const p1 = baselineConv / 100;
   const p2 = (baselineConv + mdePct) / 100;
   const zAlpha = 1.96;
@@ -35,7 +31,6 @@ export default function SimulatorAndAB() {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-      {/* Part 1: HSR Turnaround Simulator */}
       <div style={{ background: 'linear-gradient(135deg, #111827 0%, #0f172a 100%)', border: '1px solid #38bdf8', borderRadius: '14px', padding: '24px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', marginBottom: '20px' }}>
           <div>
@@ -115,7 +110,6 @@ export default function SimulatorAndAB() {
         </div>
       </div>
 
-      {/* Part 2: Statistical A/B Test Power & Sample Size Calculator */}
       <div style={{ background: '#111827', borderRadius: '14px', padding: '24px', border: '1px solid #1f2937' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -127,7 +121,7 @@ export default function SimulatorAndAB() {
           </span>
         </div>
         <p style={{ color: '#94a3b8', fontSize: '13px', margin: '0 0 18px' }}>
-          Before rolling out a Rs 299 free-delivery threshold across HSR Layout, calculate exact sample size and experiment duration to detect conversion shifts without peeking bias.
+          Calculate exact sample size and experiment runtime before rolling out a Rs 299 free-delivery threshold in HSR Layout.
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginBottom: '20px' }}>

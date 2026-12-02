@@ -1,5 +1,5 @@
 ﻿import React, { useState } from 'react';
-import { Database, Layers, Copy, Check, Search, Table } from 'lucide-react';
+import { Database, Layers, Copy, Check, Table } from 'lucide-react';
 import { ALL_QUERIES } from './sqlQueries';
 
 export default function WarehouseTab({ sampleOrders }) {
@@ -22,7 +22,6 @@ export default function WarehouseTab({ sampleOrders }) {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-      {/* 3-Table Relational Schema */}
       <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
           <Layers size={18} color="#38bdf8" />
@@ -44,7 +43,6 @@ export default function WarehouseTab({ sampleOrders }) {
         </div>
       </div>
 
-      {/* 8-Query SQL Workbench */}
       <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
           <Database size={18} color="#38bdf8" />
@@ -85,7 +83,6 @@ export default function WarehouseTab({ sampleOrders }) {
         </div>
       </div>
 
-      {/* Live Transaction Warehouse Explorer */}
       <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '14px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>

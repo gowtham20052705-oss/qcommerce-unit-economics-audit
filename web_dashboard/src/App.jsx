@@ -4,8 +4,7 @@ import {
   LineChart, Line, ReferenceLine, Cell, ComposedChart
 } from 'recharts';
 import {
-  BarChart3, Sliders, AlertTriangle, TrendingUp, Clock,
-  Database, FileText, Filter, Download, Flame
+  BarChart3, Sliders, Database, FileText, Filter, Download, Flame
 } from 'lucide-react';
 import auditData from './data/auditData.json';
 import SimulatorAndAB from './SimulatorAndAB';
@@ -15,10 +14,9 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('command');
   const [selectedZone, setSelectedZone] = useState('ALL');
 
-  const { stores, mom, sla, promo, cohorts, heatmap, pareto, channels, sampleOrders } = auditData;
+  const { stores, mom, sla, promo, cohorts, heatmap, pareto, sampleOrders } = auditData;
   const activeStore = selectedZone === 'ALL' ? null : stores.find((s) => s.zone === selectedZone);
 
-  // Waterfall Data (Network or Selected Zone)
   const wfSource = activeStore || {
     product_margin: stores.reduce((a, b) => a + b.product_margin, 0),
     delivery_fees: stores.reduce((a, b) => a + b.delivery_fees, 0),
@@ -37,7 +35,6 @@ export default function App() {
     { name: '= Net Profit', val: Math.round(wfSource.net_profit / 1000), color: wfSource.net_profit >= 0 ? '#10b981' : '#ef4444' },
   ];
 
-  // Build 24x6 Peak-Hour Heatmap Grid (Hours 7 to 23)
   const zonesList = ['HSR Layout', 'Whitefield', 'Indiranagar', 'Koramangala', 'RR Nagar', 'Jayanagar'];
   const hoursList = [8, 10, 12, 14, 16, 18, 19, 20, 21, 22];
   const getCellBreach = (zone, hr) => {
@@ -69,7 +66,6 @@ export default function App() {
   return (
     <div style={{ fontFamily: 'system-ui, -apple-system, sans-serif', background: '#090d16', color: '#f8fafc', minHeight: '100vh', padding: '24px' }}>
       <div style={{ maxWidth: '1220px', margin: '0 auto' }}>
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', borderBottom: '1px solid #1e293b', paddingBottom: '18px', marginBottom: '20px' }}>
           <div>
             <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
@@ -96,7 +92,6 @@ export default function App() {
           </div>
         </div>
 
-        {/* 5-Module Navigation Bar */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '24px' }}>
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             {[
@@ -145,7 +140,6 @@ export default function App() {
           )}
         </div>
 
-        {/* MODULE 1: COMMAND CENTER & P&L WATERFALL */}
         {activeTab === 'command' && (
           <>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginBottom: '24px' }}>
@@ -188,7 +182,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Unit Economics Waterfall + Store Net Profit */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(460px, 1fr))', gap: '20px', marginBottom: '24px' }}>
               <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
                 <h3 style={{ margin: '0 0 4px', fontSize: '15px' }}>
@@ -226,7 +219,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Promo Cannibalization & Pareto */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(460px, 1fr))', gap: '20px' }}>
               <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
                 <h3 style={{ margin: '0 0 12px', fontSize: '15px' }}>HSR vs. Peers Basket Unit Economics (Query 04)</h3>
@@ -275,10 +267,8 @@ export default function App() {
           </>
         )}
 
-        {/* MODULE 2: OPS HEATMAP, SLA CLIFF & COHORT RETENTION */}
         {activeTab === 'ops' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            {/* 24x6 Peak-Hour Bottleneck Heatmap */}
             <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
               <h3 style={{ margin: '0 0 4px', fontSize: '16px' }}>24-Hour × 6-Zone SLA Breach Heatmap (% Orders Exceeding 12 Mins — Query 06)</h3>
               <p style={{ margin: '0 0 16px', fontSize: '12px', color: '#94a3b8' }}>
@@ -313,11 +303,10 @@ export default function App() {
               </div>
             </div>
 
-            {/* Cohort Matrix & SLA Rating Cliff */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(460px, 1fr))', gap: '20px' }}>
               <div style={{ background: '#111827', borderRadius: '12px', padding: '20px', border: '1px solid #1f2937' }}>
                 <h3 style={{ margin: '0 0 4px', fontSize: '15px' }}>First-Order SLA Cohort Retention Matrix (Query 05)</h3>
-                <p style={{ margin: '0 0 16px', fontSize: '12px', color: '#94a3b8' }}>A late first order (>12m) causes an immediate -9.0 pp Month-1 retention drop</p>
+                <p style={{ margin: '0 0 16px', fontSize: '12px', color: '#94a3b8' }}>A late first order (&gt;12m) causes an immediate -9.0 pp Month-1 retention drop</p>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px', textAlign: 'center' }}>
                   <thead>
                     <tr style={{ color: '#94a3b8', borderBottom: '1px solid #1f2937' }}>
@@ -365,13 +354,10 @@ export default function App() {
           </div>
         )}
 
-        {/* MODULE 3: SIMULATOR & STATISTICAL A/B POWER CALCULATOR */}
         {activeTab === 'sim' && <SimulatorAndAB />}
 
-        {/* MODULE 4: SQL WORKBENCH & LIVE WAREHOUSE EXPLORER */}
         {activeTab === 'warehouse' && <WarehouseTab sampleOrders={sampleOrders} />}
 
-        {/* MODULE 5: VP CASE STUDY MEMO */}
         {activeTab === 'memo' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
             <div style={{ background: '#111827', borderRadius: '12px', padding: '24px', border: '1px solid #1f2937' }}>
